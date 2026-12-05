@@ -1,5 +1,8 @@
 # zengate
 
+> [!WARNING]
+> **This project is unmaintained.** zengate existed to put OpenCode's free Zen models behind an OpenAI-compatible API, and that free tier was generous enough to justify the upkeep. OpenCode has since removed those limits, which was the project's whole reason to exist, so development has stopped. The code and the published packages stay available as they are under the MIT license; expect no new releases, fixes or responses to issues and pull requests.
+
 [![CI](https://github.com/developingchet/zengate/actions/workflows/ci.yml/badge.svg)](https://github.com/developingchet/zengate/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/zengate)](https://www.npmjs.com/package/zengate)
 [![npm downloads](https://img.shields.io/npm/dm/zengate)](https://www.npmjs.com/package/zengate)
